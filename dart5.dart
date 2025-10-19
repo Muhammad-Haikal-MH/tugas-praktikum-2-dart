@@ -30,3 +30,5 @@ while (nimAntrean.isNotEmpty) {
   print("Antrean saat ini: $nimAntrean");
 }
 }
+// c. kode menampilkan antrean NIM yang dipecah menjadi karakter-karakter individual, kemudian mengeluarkan setiap karakter satu per satu dari antrean hingga kosong, sambil menampilkan elemen yang dikeluarkan dan kondisi antrean saat ini setelah setiap pengeluaran.
+// nim awal: 12345 jadi nim list: [1, 2, 3, 4, 5]
